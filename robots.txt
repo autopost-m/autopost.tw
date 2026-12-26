@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.autopost.tw/sitemap.xml
+Sitemap: https://autopost.tw/sitemap.xml
